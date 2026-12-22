@@ -9,6 +9,6 @@ OpenBao Operator is not an official OpenBao project.
 - [Project website](https://kubebao.org/)
 - [Operator documentation](https://docs.kubebao.org/)
 - [Contributor guide](https://docs.kubebao.org/contribute/)
-- [Project move and API-group migration](https://github.com/kubebao/openbao-operator/issues/785)
+- [Repository move announcement](https://github.com/kubebao/openbao-operator/issues/785)
 
-The repository transfer is complete. The Kubernetes API remains `openbao.org/v1alpha1`; an API-group migration requires a separate release.
+OpenBao Operator serves `kubebao.org/v1alpha1` starting with 0.7. Version 0.6 uses `openbao.org/v1alpha1`. To move from 0.6 to 0.7, [follow the API group migration guide](https://docs.kubebao.org/docs/operate/api-group-migration/). Do not upgrade in place.
