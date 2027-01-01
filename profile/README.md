@@ -1,14 +1,10 @@
-# KubeBao
-
-**Kubernetes-native lifecycle management for OpenBao.**
-
-KubeBao is an independent open-source project. Its main project is [OpenBao Operator](https://github.com/kubebao/openbao-operator), which installs and operates OpenBao clusters on Kubernetes.
-
+[KubeBao](https://kubebao.org/) is an independent open-source project. We maintain
+[OpenBao Operator](https://github.com/kubebao/openbao-operator), which manages OpenBao clusters on Kubernetes.
 OpenBao Operator is not an official OpenBao project.
 
-- [Project website](https://kubebao.org/)
-- [Operator documentation](https://docs.kubebao.org/)
-- [Contributor guide](https://docs.kubebao.org/contribute/)
-- [Repository move announcement](https://github.com/kubebao/openbao-operator/issues/785)
+[Get started](https://docs.kubebao.org/docs/get-started/) ·
+[Operate a cluster](https://docs.kubebao.org/docs/operate/) ·
+[Contribute](https://docs.kubebao.org/contribute/)
 
-OpenBao Operator serves `kubebao.org/v1alpha1` starting with 0.7. Version 0.6 uses `openbao.org/v1alpha1`. To move from 0.6 to 0.7, [follow the API group migration guide](https://docs.kubebao.org/docs/operate/api-group-migration/). Do not upgrade in place.
+**Running OpenBao Operator 0.6?** Do not upgrade in place.
+[Follow the API group migration guide for 0.7](https://docs.kubebao.org/docs/operate/api-group-migration/).
