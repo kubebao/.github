@@ -4,11 +4,10 @@ title = "KubeBao"
 disableKinds = ["taxonomy", "term", "RSS", "sitemap"]
 
 [params]
-description = "Kubernetes-native lifecycle management for OpenBao. KubeBao is an independent open-source project and the home of OpenBao Operator."
+description = "KubeBao is an independent open-source project. We maintain OpenBao Operator for Kubernetes. The operator provisions OpenBao clusters, manages TLS certificates, schedules backups and coordinates upgrades."
 organization = "https://github.com/kubebao"
 operatorRepository = "https://github.com/kubebao/openbao-operator"
 operatorDocumentation = "https://docs.kubebao.org/"
-migrationIssue = "https://github.com/kubebao/openbao-operator/issues/785"
 
 [outputs]
 home = ["HTML"]

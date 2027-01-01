@@ -1,13 +1,12 @@
-{{/* Adapted from OpenBao Operator's quiet landing layout. Replaced documentation status and version routes with KubeBao project content. */}}
 {{ define "body" }}
 <main id="main-content" class="home-main home-quiet">
   <section class="home-intro" aria-labelledby="site-title">
     <div class="home-intro-copy">
       <h1 id="site-title">KubeBao</h1>
-      <p class="home-summary">Kubernetes-native lifecycle management for OpenBao.</p>
+      <p class="home-summary">{{ site.Params.description }}</p>
       <div class="hero-actions">
-        <a class="button button-primary" href="{{ site.Params.operatorDocumentation }}">
-          Read the docs <span aria-hidden="true">→</span>
+        <a class="button button-primary" href="{{ site.Params.operatorDocumentation }}docs/get-started/">
+          Get started <span aria-hidden="true">→</span>
         </a>
         <a class="button button-secondary" href="{{ site.Params.operatorRepository }}">
           OpenBao Operator on GitHub
@@ -15,27 +14,26 @@
       </div>
     </div>
     <aside class="home-current" aria-labelledby="main-project">
-      <p>Main project</p>
-      <h2 id="main-project">OpenBao Operator</h2>
-      <a href="{{ site.Params.operatorDocumentation }}docs/get-started/">Get started <span aria-hidden="true">→</span></a>
+      <h2 id="main-project">Existing installations</h2>
+      <a href="{{ site.Params.operatorDocumentation }}docs/operate/">Operate a cluster <span aria-hidden="true">→</span></a>
+      <a href="{{ site.Params.operatorDocumentation }}docs/operate/upgrade-operator/">Upgrade the operator <span aria-hidden="true">→</span></a>
     </aside>
   </section>
 
   <section class="home-project" aria-labelledby="project-move">
     <div>
-      <h2 id="project-move">OpenBao Operator API group</h2>
-      <p>OpenBao Operator serves <code>kubebao.org/v1alpha1</code> starting with 0.7. Version 0.6 uses <code>openbao.org/v1alpha1</code>. Do not upgrade from 0.6 to 0.7 in place.</p>
+      <h2 id="project-move">Upgrading from 0.6?</h2>
+      <p>Do not upgrade in place. OpenBao Operator 0.7 changes the API group from <code>openbao.org</code> to <code>kubebao.org</code>.</p>
     </div>
     <div class="home-project-links">
       <a href="{{ site.Params.operatorDocumentation }}docs/operate/api-group-migration/">Migrate from 0.6 to 0.7 <span aria-hidden="true">→</span></a>
-      <a href="{{ site.Params.migrationIssue }}">Repository move announcement <span aria-hidden="true">→</span></a>
     </div>
   </section>
 
   <section class="home-project home-contribute" aria-labelledby="contribute">
     <div>
       <h2 id="contribute">Contribute</h2>
-      <p>Contribute code or documentation, report an issue, or share feedback from running the operator.</p>
+      <p>Improve the handbook, contribute code or report a problem with the operator.</p>
     </div>
     <div class="home-project-links">
       <a href="{{ site.Params.operatorDocumentation }}contribute/">Contributor guide</a>
